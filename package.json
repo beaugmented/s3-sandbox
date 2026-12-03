@@ -25,7 +25,7 @@
 		"@changesets/config": "4.1.0",
 		"@dprint/json": "0.26.0",
 		"@dprint/markdown": "0.29.1",
-		"@dprint/oxc": "0.52.1",
+		"@dprint/oxc": "0.53.0",
 		"@dprint/toml": "0.10.0",
 		"@types/node": "26.6.11",
 		"@vitest/coverage-v8": "catalog:",
