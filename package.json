@@ -26,7 +26,7 @@
 		"@dprint/json": "0.28.2",
 		"@dprint/markdown": "0.30.2",
 		"@dprint/oxc": "0.53.1",
-		"@dprint/toml": "0.11.1",
+		"@dprint/toml": "0.11.2",
 		"@types/node": "26.6.11",
 		"@vitest/coverage-v8": "catalog:",
 		"cspell": "10.7.0",
