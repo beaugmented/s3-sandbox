@@ -219,8 +219,8 @@ importers:
         specifier: 0.54.1
         version: 0.54.1
       '@dprint/toml':
-        specifier: 0.11.2
-        version: 0.11.2
+        specifier: 0.11.3
+        version: 0.11.3
       '@types/node':
         specifier: 26.6.11
         version: 26.6.11
@@ -870,8 +870,8 @@ packages:
   '@dprint/oxc@0.54.1':
     resolution: {integrity: sha512-XdlLteJEiMeTlkbFAgD4py3xpmTckBGZZaKK5K88mo/rcmOHJlgVnfIH5YWUal93cAtTtkGeiS+gtUMQrPJQTw==}
 
-  '@dprint/toml@0.11.2':
-    resolution: {integrity: sha512-ILwTmpMoO9JCff103ZJruNaTt8IQ6wbpbfFs6u3in3ydCCeYqY0ugiJN4J8g0tlPanUiRmH7/ZNZbQNeIzoxNw==}
+  '@dprint/toml@0.11.3':
+    resolution: {integrity: sha512-1K8lSK2UzsI5O6zPdq2/6zbN4LA4ghrnZ10/1c6mFdT5DYOT9YLrx41nC0OQlUxTVgw+rsHyqg5M8RBeBy1GmQ==}
 
   '@dprint/win32-arm64@0.66.1':
     resolution: {integrity: sha512-Gqwu7lHQ8LRd/N+PAFuCHQcKuXrUtCmaJfkVZ5cwZ40cfmNbF7pa7KcreTN1CuUWzWShE0izAHsBETov4aNtZg==}
@@ -2993,7 +2993,7 @@ snapshots:
 
   '@dprint/oxc@0.54.1': {}
 
-  '@dprint/toml@0.11.2': {}
+  '@dprint/toml@0.11.3': {}
 
   '@dprint/win32-arm64@0.66.1':
     optional: true
