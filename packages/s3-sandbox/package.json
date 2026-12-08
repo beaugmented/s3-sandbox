@@ -79,7 +79,7 @@
 		"@smithy/core": "3.42.0",
 		"@smithy/signature-v4": "5.7.6",
 		"@types/he": "1.2.3",
-		"breakage": "0.10.2",
+		"breakage": "0.10.3",
 		"p-map": "7.1.2"
 	},
 	"packageManager": "pnpm@12.26.0",

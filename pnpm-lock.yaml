@@ -262,7 +262,7 @@ importers:
         version: 26.6.11
       comline:
         specifier: 0.9.3
-        version: 0.9.3(arktype@2.2.9)(zod@4.6.7)
+        version: 0.9.3(arktype@3.0.4)(zod@4.6.7)
       fast-xml-parser:
         specifier: 5.12.1
         version: 5.12.1
@@ -290,7 +290,7 @@ importers:
         version: 3.1185.0
       '@breakage/changesets':
         specifier: 0.1.0
-        version: 0.1.0(breakage@0.10.2(zod@4.6.7))
+        version: 0.1.0(breakage@0.10.3(zod@4.6.7))
       '@smithy/core':
         specifier: 3.42.0
         version: 3.42.0
@@ -301,19 +301,13 @@ importers:
         specifier: 1.2.3
         version: 1.2.3
       breakage:
-        specifier: 0.10.2
-        version: 0.10.2(zod@4.6.7)
+        specifier: 0.10.3
+        version: 0.10.3(zod@4.6.7)
       p-map:
         specifier: 7.1.2
         version: 7.1.2
 
 packages:
-
-  '@ark/schema@0.56.8':
-    resolution: {integrity: sha512-R05TOe85oQBGFFw2zKMuZpqkXibLKuC/aJt6VwFn5Cjc4x3NkWfhvGRpRDycNkj3ddcHnOPtIsmjVowJO9Yxdw==}
-
-  '@ark/util@0.56.8':
-    resolution: {integrity: sha512-XLiQyGfpJcws1zCtp2Cva8s1oheCdFn1Rt6JSyC4NnkDrpwCJnlaiawuuOc1Z97vMH+jEzW5vyyf0xOju5wUQA==}
 
   '@aws-sdk/checksums@3.1002.8':
     resolution: {integrity: sha512-ZyhZXsDqSDjJaOeg5w22mjeJK0bb9W2zWURxyDBCBxO1IoaAmKfZtbldEsjZn4TdCYojcfTP2Ei/4gBmma9RzA==}
@@ -889,8 +883,8 @@ packages:
     peerDependencies:
       hono: ^4 || ^5.0.0-0
 
-  '@isaacs/nonrecursive-glob-match@1.0.3':
-    resolution: {integrity: sha512-SI7kyKHq4XXDRozw+r9GlRZkia1ZkFrpLW98r2IC2Bpr8YkFGE3fvjzmxCG0x78A++69HmDNrDvSMYBZmHGpKA==}
+  '@isaacs/nonrecursive-glob-match@1.1.0':
+    resolution: {integrity: sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw==}
 
   '@jridgewell/resolve-uri@3.1.2':
     resolution: {integrity: sha512-bRISgCIjP20/tbWSPWMEi54QVPRZExkuD9lJL+UIxUKtwVJA8wW1Trb1jMs1RFXo1CBTNZ/5hpC9QvmKWdopKw==}
@@ -1192,8 +1186,8 @@ packages:
   '@simple-git/args-pathspec@1.0.4':
     resolution: {integrity: sha512-EtMX6XjRWSastG2SdkmSQByPtJ9dx/NIjnHbpQPCYt62j4RmSx5rgLTGpw0YCjF5h191gZOmBfheOT23cRSFdw==}
 
-  '@simple-git/argv-parser@2.0.1':
-    resolution: {integrity: sha512-M++IaVWrN+vYalilOHfwvT2IL3wYZtVEBQpmX6DLSOJLtxbZ+SUeIDE3IiPogzhPACLajwtxfa5rp+ZX1FczzQ==}
+  '@simple-git/argv-parser@3.1.1':
+    resolution: {integrity: sha512-BWmFv6Bl71JTImR8//UzHT+9LMZhP106K+OXjZO34oa6OT4BIHI5tHFw+4peYGhEikcYFIYVVQ7pI/eqVooyUg==}
 
   '@smithy/core@3.42.0':
     resolution: {integrity: sha512-qyh3zXvxCWOLWa6cyQEsyEDDIwUoBExz6cp5Aj2LOwbO3mgrFB8POL0wggbCXRrUt7gRDkgmVH3w2TP/UBiuFA==}
@@ -1651,11 +1645,9 @@ packages:
   aria-query@5.3.0:
     resolution: {integrity: sha512-b0P0sZPKtyu8HkeRAfCq0IfURZK+SuwMjY1UXGBU27wpAiTwQAIlq56IbIO+ytk/JjS1fMR14ee5WBBfKi5J6A==}
 
-  arkregex@0.0.14:
-    resolution: {integrity: sha512-G3I/uCtWE0IKQiPh0qqmmAFDdtjZKZQ5mNPR6gJBeAMZ7VqYCpoaDeXnLju2Zo6ywExtmxZJELeVFb0MPDjPyA==}
-
-  arktype@2.2.9:
-    resolution: {integrity: sha512-Cja0IMEn19rB35on9da1i1z6QMasuS7ULffXbetCry09jvCGYT8Bi1KgYiqri5FymF4nQAXkM90yksYkgSK2EA==}
+  arktype@3.0.4:
+    resolution: {integrity: sha512-oPr5Oea7N8ssQ36QxBQ6PSHe7dOhGy+h1ub3AYQea5l/Ej+LSKYRsCn8m+YL4tJDRrwKpJNLWghzrHfLxBeyJw==}
+    hasBin: true
 
   array-timsort@1.0.3:
     resolution: {integrity: sha512-/+3GRL7dDAGEfM6TseQk/U+mi18TU2Ms9I3UlLdUMhz2hbvGNTKdj9xniwXfUqgYhHxRx0+8UnKkvlNwVU+cWQ==}
@@ -1681,8 +1673,8 @@ packages:
     resolution: {integrity: sha512-YovQ3rzhaLMIrDjNDMkNS01tea93qhEhG5xy8f6+R0l+dw3Ki+5sCoIoI942iuLZTHWogWktgwVDhU09iNEimQ==}
     engines: {node: 20 || >=22}
 
-  breakage@0.10.2:
-    resolution: {integrity: sha512-woDmVb3OQpDO185nJVFWLIilqiGq+UZzonp11rl+ICM9ZmoBqQP/qbls0Bvm6g1R4qIzW1muOdkghAuBUJlT8A==}
+  breakage@0.10.3:
+    resolution: {integrity: sha512-qihS1EKDD6b+lvq2iDRgWTcSWzAdvWj+YpzrmwIQ2WbDREB0E+IbC7rSyEj1RmnXWY7LcH+xrWZhLe0u6foPJg==}
     hasBin: true
 
   buffer@5.6.0:
@@ -2005,8 +1997,8 @@ packages:
   magicast@0.5.5:
     resolution: {integrity: sha512-UicdXN8zQ3JHlxVq+28afMXPr1z7WNY6+7EJnzTdQWkTAlMLF5fNCCKxJHBQwGaNGR11581EiQmQzx73+MvszA==}
 
-  minimatch@11.0.4:
-    resolution: {integrity: sha512-/UJ1dEoVQTjPNDh6SGlUo+ueLMmoHTas4q+8yaAR/5t6nLAIiBDJtoYUh20IYleix7ehiQkgczb84PE3uzHkxg==}
+  minimatch@11.0.10:
+    resolution: {integrity: sha512-L3/cjhQ5E6lft0VCp/2mO3Ic74RnutKy3rz7iGwp/6w1hKcO262g2rbfacFyw6eBig5OdI0nu5PpuA0/WQs9Tw==}
     engines: {node: 20 || >=22}
 
   mri@1.2.0:
@@ -2134,8 +2126,8 @@ packages:
     resolution: {integrity: sha512-PcByqNyT/38F2kDNi006HAMRJaULuBzq/FOsw3qdZvX/GA9W/jamDaRskgHjubHiftXK5sIFxLNkvrXUwcof6Q==}
     engines: {node: '>= 0.4'}
 
-  simple-git@4.0.2:
-    resolution: {integrity: sha512-l0sIsv9VrPwovKELFDBOj/lhmIcbMvxBk2B+hRhsMM4/VL3gKtuZvYnBNixVo+N/0HnqQx2cBdLvxnAbygHpqA==}
+  simple-git@4.2.1:
+    resolution: {integrity: sha512-umB87Qpd1nZV81rj5ElISBmhknntFMFEskdCaBdNo8uwNWHNXb/AriYwxv58b57tDAzTjwLml6vZ62ElOu7Ddg==}
 
   sirv@3.0.2:
     resolution: {integrity: sha512-2wcC/oGxHis/BoHkkPwldgiPSYcpZK3JU28WoMVv55yHJgcZ8rlXvuG9iZggz+sU1d4bRgIGASwyWqjxu3FM0g==}
@@ -2328,12 +2320,6 @@ packages:
     resolution: {integrity: sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==}
 
 snapshots:
-
-  '@ark/schema@0.56.8':
-    dependencies:
-      '@ark/util': 0.56.8
-
-  '@ark/util@0.56.8': {}
 
   '@aws-sdk/checksums@3.1002.8':
     dependencies:
@@ -2544,14 +2530,14 @@ snapshots:
 
   '@blazediff/core@1.10.0': {}
 
-  '@breakage/changesets@0.1.0(breakage@0.10.2(zod@4.6.7))':
+  '@breakage/changesets@0.1.0(breakage@0.10.3(zod@4.6.7))':
     dependencies:
       '@changesets/assemble-release-plan': 7.0.0
       '@changesets/config': 4.1.0
       '@changesets/pre': 3.0.0
       '@changesets/read': 1.0.1
       '@manypkg/get-packages': 3.1.0
-      breakage: 0.10.2(zod@4.6.7)
+      breakage: 0.10.3(zod@4.6.7)
 
   '@changesets/apply-release-plan@8.2.0':
     dependencies:
@@ -3005,7 +2991,7 @@ snapshots:
     dependencies:
       hono: 4.13.23
 
-  '@isaacs/nonrecursive-glob-match@1.0.3': {}
+  '@isaacs/nonrecursive-glob-match@1.1.0': {}
 
   '@jridgewell/resolve-uri@3.1.2': {}
 
@@ -3171,7 +3157,7 @@ snapshots:
 
   '@simple-git/args-pathspec@1.0.4': {}
 
-  '@simple-git/argv-parser@2.0.1':
+  '@simple-git/argv-parser@3.1.1':
     dependencies:
       '@simple-git/args-pathspec': 1.0.4
 
@@ -3498,15 +3484,7 @@ snapshots:
     dependencies:
       dequal: 2.0.3
 
-  arkregex@0.0.14:
-    dependencies:
-      '@ark/util': 0.56.8
-
-  arktype@2.2.9:
-    dependencies:
-      '@ark/schema': 0.56.8
-      '@ark/util': 0.56.8
-      arkregex: 0.0.14
+  arktype@3.0.4: {}
 
   array-timsort@1.0.3: {}
 
@@ -3528,13 +3506,13 @@ snapshots:
     dependencies:
       balanced-match: 4.0.4
 
-  breakage@0.10.2(zod@4.6.7):
+  breakage@0.10.3(zod@4.6.7):
     dependencies:
-      arktype: 2.2.9
-      comline: 0.9.3(arktype@2.2.9)(zod@4.6.7)
-      minimatch: 11.0.4
+      arktype: 3.0.4
+      comline: 0.9.3(arktype@3.0.4)(zod@4.6.7)
+      minimatch: 11.0.10
       semver: 7.8.6
-      simple-git: 4.0.2
+      simple-git: 4.2.1
       takua: 0.2.3
     transitivePeerDependencies:
       - supports-color
@@ -3557,12 +3535,12 @@ snapshots:
 
   chalk@6.0.1: {}
 
-  comline@0.9.3(arktype@2.2.9)(zod@4.6.7):
+  comline@0.9.3(arktype@3.0.4)(zod@4.6.7):
     dependencies:
       '@standard-schema/spec': 1.1.0
       treetrunks: 0.1.13
     optionalDependencies:
-      arktype: 2.2.9
+      arktype: 3.0.4
       zod: 4.6.7
 
   commander@15.1.0: {}
@@ -3852,9 +3830,9 @@ snapshots:
       '@babel/types': 7.29.8
       source-map-js: 1.2.2
 
-  minimatch@11.0.4:
+  minimatch@11.0.10:
     dependencies:
-      '@isaacs/nonrecursive-glob-match': 1.0.3
+      '@isaacs/nonrecursive-glob-match': 1.1.0
       brace-expansion: 5.0.12
 
   mri@1.2.0: {}
@@ -3973,12 +3951,12 @@ snapshots:
 
   shell-quote@1.12.0: {}
 
-  simple-git@4.0.2:
+  simple-git@4.2.1:
     dependencies:
       '@kwsites/file-exists': 1.1.1
       '@kwsites/promise-deferred': 1.1.1
       '@simple-git/args-pathspec': 1.0.4
-      '@simple-git/argv-parser': 2.0.1
+      '@simple-git/argv-parser': 3.1.1
       debug: 4.4.3
     transitivePeerDependencies:
       - supports-color
