@@ -213,8 +213,8 @@ importers:
         specifier: 0.28.3
         version: 0.28.3
       '@dprint/markdown':
-        specifier: 0.30.2
-        version: 0.30.2
+        specifier: 0.30.3
+        version: 0.30.3
       '@dprint/oxc':
         specifier: 0.54.1
         version: 0.54.1
@@ -864,8 +864,8 @@ packages:
     os: [linux]
     libc: [musl]
 
-  '@dprint/markdown@0.30.2':
-    resolution: {integrity: sha512-ywNuW4jHfPujO2Al6aBtizAi10zJ6Aw7iUBJaMlbUgkxhAURJXayIZ6LT3EekJcJ8uSaBiuPusJaqPSm/c3Xcw==}
+  '@dprint/markdown@0.30.3':
+    resolution: {integrity: sha512-iUWl1Lpcm7qVPl1/zXz1Z2PLUHwGBilU4IVBbNO9j7D4aKFbUO29rG4hDWj0KPxsKdNI5I4MCAzF5C0sDoMePw==}
 
   '@dprint/oxc@0.54.1':
     resolution: {integrity: sha512-XdlLteJEiMeTlkbFAgD4py3xpmTckBGZZaKK5K88mo/rcmOHJlgVnfIH5YWUal93cAtTtkGeiS+gtUMQrPJQTw==}
@@ -2989,7 +2989,7 @@ snapshots:
   '@dprint/linux-x64-musl@0.66.1':
     optional: true
 
-  '@dprint/markdown@0.30.2': {}
+  '@dprint/markdown@0.30.3': {}
 
   '@dprint/oxc@0.54.1': {}
 
