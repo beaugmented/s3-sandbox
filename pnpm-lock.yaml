@@ -256,7 +256,7 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: 2.1.11
-        version: 2.1.11(hono@4.13.23)
+        version: 2.1.11(hono@4.13.24)
       '@types/node':
         specifier: 26.6.11
         version: 26.6.11
@@ -270,8 +270,8 @@ importers:
         specifier: 2.0.0
         version: 2.0.0
       hono:
-        specifier: 4.13.23
-        version: 4.13.23
+        specifier: 4.13.24
+        version: 4.13.24
       takua:
         specifier: 0.2.3
         version: 0.2.3
@@ -1877,8 +1877,8 @@ packages:
     engines: {node: '>=22'}
     hasBin: true
 
-  hono@4.13.23:
-    resolution: {integrity: sha512-OS90dj7dcsftEEWCOef8jRbnHE5lbrOq0hNRqjSyPsOnaGZvvfof1KS05hQNb4kUOCfDq1mG3PmHoX37DMnHQg==}
+  hono@4.13.24:
+    resolution: {integrity: sha512-p981GJXImXdtToFBi2P9SiopUeDDqGiFYj/J29F0bNw9QiiTS/pyU5MwA2VhJCOdg0BD9rCamVrxVSv23PxPeg==}
     engines: {node: '>=16.9.0'}
 
   human-id@4.2.2:
@@ -2998,9 +2998,9 @@ snapshots:
   '@dprint/win32-x64@0.66.2':
     optional: true
 
-  '@hono/node-server@2.1.11(hono@4.13.23)':
+  '@hono/node-server@2.1.11(hono@4.13.24)':
     dependencies:
-      hono: 4.13.23
+      hono: 4.13.24
 
   '@isaacs/nonrecursive-glob-match@1.1.0': {}
 
@@ -3757,7 +3757,7 @@ snapshots:
 
   he@2.0.0: {}
 
-  hono@4.13.23: {}
+  hono@4.13.24: {}
 
   human-id@4.2.2: {}
 
