@@ -21,7 +21,7 @@
 		"cov": "vp run -r --no-cache cov"
 	},
 	"devDependencies": {
-		"@changesets/cli": "3.1.0",
+		"@changesets/cli": "3.2.0",
 		"@changesets/config": "4.1.0",
 		"@dprint/json": "0.28.3",
 		"@dprint/markdown": "0.31.1",
